@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+output/
+第一阶段_标注结果.png
+第二阶段_预测演示.mp4
+相机标定.json

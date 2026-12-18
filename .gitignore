@@ -1,0 +1,11 @@
+# 根目录共用忽略项。各子目录仍使用自己的 .gitignore。
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
