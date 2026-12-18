@@ -1,1 +1,5 @@
-# Learning-Notes
+# CPL Notes
+
+CPL（智能程序设计-C）学习笔记。
+
+- [力扣链表题讲义](力扣链表题讲义.pdf)
